@@ -1,11 +1,11 @@
 ---
-name: critical-thinking
-description: Structured scientific peer-review and critical-thinking workflow for papers, manuscripts, preprints, abstracts, and research claims. Use when Codex is asked to review a paper, perform critical review, simulate a rigorous peer reviewer, identify assumptions, test evidentiary support, design falsification paths, or produce revision recommendations for academic writing.
+name: sci-review
+description: Critical SCI paper review workflow for manuscripts, preprints, abstracts, and research claims. Use when Claude Code or Codex is asked to review a paper, perform peer review, simulate a rigorous reviewer, identify explicit and hidden assumptions, audit evidence, test evidentiary support, design falsification paths, or produce Major/Minor/Polish revision recommendations.
 ---
 
-# Critical Thinking
+# sci-review
 
-Use this skill to produce a rigorous, source-grounded scientific review rather than a language polish or generic summary.
+Use this skill to produce a rigorous, source-grounded scientific review rather than a language polish or generic summary. It is designed for Claude Code and Codex skill folders.
 
 ## Core Stance
 
@@ -103,4 +103,4 @@ When the user provides only an abstract or a short excerpt, include:
 
 ## Reference Material
 
-For the detailed CRISPE-style framework and Chinese-language prompt, read `references/review-framework.md`.
+For the detailed CRISPE-style framework and Chinese-language reviewer prompt, read `references/review-framework.md`.

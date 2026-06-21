@@ -1,3 +1,3 @@
-display_name: Critical Thinking
-short_description: Structured scientific peer review with assumptions, evidence, and falsification checks.
+display_name: sci-review
+short_description: Critical SCI paper review with assumptions, evidence, and falsification checks.
 default_prompt: Use this skill to perform a rigorous critical review of a scientific paper, focusing on hidden assumptions, evidentiary support, falsifiability, and actionable revisions.

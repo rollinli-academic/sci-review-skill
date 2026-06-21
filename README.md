@@ -1,11 +1,11 @@
-# Critical Thinking
+# sci-review-skill
 
-`critical-thinking` is a Codex skill for structured scientific peer review. It helps an AI reviewer move beyond summary or language polishing and instead examine a paper's assumptions, evidence, causal logic, falsifiability, and revision path.
+`sci-review` is a Claude Code / Codex skill for structured SCI paper review. It helps an AI reviewer move beyond summary or language polishing and instead examine a paper's assumptions, evidence, causal logic, falsifiability, and revision path.
 
 Repository link to use in forms:
 
 ```text
-https://github.com/rollinli/critical-thinking
+https://github.com/rollinli-academic/sci-review-skill
 ```
 
 ## What It Does
@@ -26,7 +26,7 @@ https://github.com/rollinli/critical-thinking
 ## Repository Structure
 
 ```text
-critical-thinking/
+sci-review-skill/
 ├── SKILL.md
 ├── README.md
 ├── LICENSE
@@ -40,19 +40,25 @@ critical-thinking/
 
 ## Install Locally
 
-Clone this repository into your Codex skills directory:
+For Claude Code:
+
+```bash
+git clone https://github.com/rollinli-academic/sci-review-skill ~/.claude/skills/sci-review
+```
+
+For Codex:
 
 ```bash
 mkdir -p ~/.codex/skills
-git clone https://github.com/rollinli/critical-thinking ~/.codex/skills/critical-thinking
+git clone https://github.com/rollinli-academic/sci-review-skill ~/.codex/skills/sci-review
 ```
 
-Then ask Codex to use `$critical-thinking` for a paper review.
+Then ask Claude Code or Codex to use `$sci-review` for a paper review.
 
 ## Example Prompt
 
 ```text
-Use $critical-thinking to review this manuscript. Focus on hidden assumptions, whether the evidence actually supports the core claim, and what experiments would falsify the conclusion.
+Use $sci-review to review this manuscript. Focus on hidden assumptions, whether the evidence actually supports the core claim, and what experiments would falsify the conclusion.
 ```
 
 ## Notes
